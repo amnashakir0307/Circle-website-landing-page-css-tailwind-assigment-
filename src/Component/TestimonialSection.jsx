@@ -8,7 +8,7 @@ const TestimonialImageSection = () => {
         
         <div className="flex flex-col md:flex-row items-center justify-between gap-[40px] md:gap-[80px]">
           
-          {/* UI Same: Mobile pe w-full aur margin 0, Desktop pe aapka w-[25%] aur ml-[25px] */}
+        
           <div className="w-full ml-0 md:w-[25%] md:ml-[25px] lg:md:w-[45%] m-auto text-left order-2 md:order-1">
             <p className="text-[#00c2cb] text-[10px] font-bold tracking-[2px] uppercase mb-[15px]">
               Our Promise

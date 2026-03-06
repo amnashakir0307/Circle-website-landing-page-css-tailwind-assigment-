@@ -45,12 +45,12 @@ const AwardsSection = () => {
     <section className="bg-white py-[60px] md:py-[100px] px-[20px] md:px-[55px] overflow-hidden">
       <div className="max-w-[903px] mx-auto text-center">
         
-        {/* 'BUILT FOR PEOPLE' line responsive size */}
+        
         <p className="text-[#00c2cb] text-[14px] md:text-[12px] tracking-[2px] uppercase mb-[15px] font-bold">
           BUILT FOR PEOPLE
         </p>
 
-        {/* Heading Fix: Mobile pe text-[26px] aur desktop pe [36px] */}
+  
         <h2 className="text-[26px] md:text-[36px] font-medium text-[#1b1b1b] mb-[40px] md:mb-[60px] leading-[1.2]">
           <span className="font-bold">Easy </span> for a beginners <span className="font-bold">Powerful </span> for expert
         </h2>

@@ -5,25 +5,25 @@ const FeaturesSection = () => {
     <section className="bg-white py-[80px] px-[20px] md:px-[55px]">
       <div className="max-w-[1200px] mx-auto text-center">
         
-        {/* Top Small Label */}
+  
         <p className="text-[#00c2cb] text-[10px] font-bold tracking-[2px] uppercase mb-[10px]">
           Built for people
         </p>
 
-        {/* Main Heading */}
+     
         <h2 className="text-[28px] md:text-[36px] text-[#1b1b1b] mb-[50px]">
           <span className="font-bold">Easy</span> for beginners. <span className="font-bold">Powerful</span> for experts.
         </h2>
 
-        {/* TABS MENU: Border-bottom ke sath */}
+
         <div className="flex justify-center border-b border-gray-200 mb-[60px] overflow-x-auto">
           <div className="flex gap-[40px] md:gap-[80px] min-w-max">
-            {/* Active Tab */}
+          
             <div className="flex items-center gap-[8px] pb-[15px] border-b-[3px] border-[#00c2cb] cursor-pointer">
               <span className="text-[#00c2cb] text-[18px]">📄</span>
               <span className="text-[#1b1b1b] font-bold text-[14px]">Create</span>
             </div>
-            {/* Other Tabs */}
+   
             <div className="flex items-center gap-[8px] pb-[15px] border-b-[3px] border-transparent hover:border-gray-300 cursor-pointer transition">
               <span className="text-gray-400 text-[18px]">☀️</span>
               <span className="text-gray-400 font-medium text-[14px]">Distribute</span>
@@ -54,7 +54,6 @@ const FeaturesSection = () => {
             </button>
           </div>
 
-          {/* Right Image Container */}
           <div className="w-full md:w-[50%]">
             <div className="relative rounded-[8px] overflow-hidden shadow-xl">
               <img 
